@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c28">
+  <meta name="description" content="คู่มือภาพจริง: ไปจุดงู เปิดรับคำเชิญปาร์ตี้อัตโนมัติ แล้วรอหัวตี้เชิญ">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="วิธีเข้าตี้ประจำ | Yulgang Rebuild">
+  <meta property="og:description" content="ไปจุดงู → ตั้งค่า → ระบบเกม → เปิดรับคำเชิญปาร์ตี้ 2 ตัว → รอหัวตี้เชิญ">
+  <meta property="og:image" content="https://deestafy.github.io/yg-join-party/04-party-toggles.jpg">
+  <title>วิธีเข้าตี้ประจำ | Yulgang Rebuild</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#172822;--muted:#5d7067;--line:#dce5dd;--forest:#102c28;--gold:#e9c480;--red:#e0313b;--paper:#f7f8f3}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans Thai",Tahoma,sans-serif;line-height:1.7}
+    img{max-width:100%;display:block}a{color:inherit}
+    .topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 20px;background:rgba(15,42,37,.97);color:#fff;font-size:14px;font-weight:700}
+    .mark{width:28px;height:28px;display:grid;place-items:center;border:1px solid #d6ad66;border-radius:8px;color:#f4d9a8}
+    .hero{background:linear-gradient(145deg,#173e34,#0d2926 70%);color:#fff;padding:56px 20px 64px}
+    .wrap{max-width:860px;margin:0 auto}
+    .eyebrow{font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--gold)}
+    .hero h1{font-size:clamp(34px,6vw,56px);line-height:1.15;margin:10px 0 14px}
+    .hero p{color:#d6e4db;font-size:17px;margin:0}
+    .route{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}.route b{background:#ffffff14;border:1px solid #ffffff2a;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600}.route i{font-style:normal;color:var(--gold);align-self:center}
+    main{padding:34px 20px 70px}
+    .step{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 20px;box-shadow:0 8px 24px rgba(22,49,39,.05)}
+    .head{display:flex;gap:14px;padding:18px 20px}.num{flex:none;width:34px;height:34px;border-radius:9px;background:#163c34;color:#f4dcaa;display:grid;place-items:center;font-weight:700}
+    .head h2{font-size:20px;line-height:1.35;margin:2px 0 4px}.head p{margin:0;color:var(--muted);font-size:15px}
+    .shot{background:#0c1d19;padding:14px;display:flex;justify-content:center}.shot img{border-radius:6px;max-height:620px;width:auto}
+    .shot.wide img{width:100%;max-height:none}
+    .warn{color:var(--red);font-weight:600}.key{display:inline-block;border:1px solid #c9d6cc;border-bottom-width:3px;border-radius:6px;padding:0 7px;font-size:13px;font-weight:600;background:#f4f7f2}
+    .btn{display:inline-block;margin-top:10px;background:#163c34;color:#f4dcaa;text-decoration:none;border-radius:9px;padding:8px 14px;font-size:14px;font-weight:600}
+    .finish{background:#163c34;color:#fff;border-radius:16px;padding:24px}.finish h2{margin:0 0 6px;font-size:21px}.finish p{margin:0;color:#dce6dc}
+    footer{text-align:center;color:#6b7d72;font-size:12px;padding:0 20px 40px}
+    @media(max-width:540px){.hero{padding:44px 18px 50px}.head{padding:15px}.head h2{font-size:18px}.shot{padding:8px}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><span class="mark">游</span>YG / คู่มือเข้าตี้ประจำ</header>
+  <section class="hero"><div class="wrap">
+    <div class="eyebrow">YULGANG REBUILD · คู่มือภาพจริง</div>
+    <h1>วิธีเข้าตี้ประจำ</h1>
+    <p>ไปที่จุดงู เปิดรับคำเชิญปาร์ตี้ 2 ตัว แล้วรอหัวตี้เชิญ เข้าตี้ได้เองอัตโนมัติ</p>
+    <div class="route"><b>ไปจุดงู</b><i>→</i><b>ตั้งค่า</b><i>→</i><b>ระบบเกม</b><i>→</i><b>เปิด 2 ตัว</b><i>→</i><b>รอเชิญ</b></div>
+  </div></section>
+  <main><div class="wrap">
+
+    <article class="step"><div class="head"><span class="num">1</span><div>
+      <h2>ไปที่จุดฟาร์มงู</h2>
+      <p>แผนที่ <b>พรรคอสรพิษ</b> · ช่อง <b>สุริยันต์ดับดารา1</b> · พิกัดประมาณ <b>[776, -761]</b> (ดูมุมบนซ้ายของแผนที่เล็ก)</p>
+      <a class="btn" href="https://deestafy.github.io/yg-snake-route/">ดูทางไปจุดงูทีละขั้น →</a>
+    </div></div>
+    <div class="shot wide"><img src="https://deestafy.github.io/yg-snake-route/13-arrived-snake-spot-with-party.jpg" alt="ถึงจุดฟาร์มงูพร้อมปาร์ตี้" loading="lazy"></div></article>
+
+    <article class="step"><div class="head"><span class="num">2</span><div>
+      <h2>กดปุ่มม้วนกระดาษ แถบล่างซ้าย</h2>
+      <p>ปุ่มสุดท้ายก่อนวงกลมเฟือง (วงแดง) หรือกด <span class="key">Ctrl</span> + <span class="key">O</span></p>
+    </div></div>
+    <div class="shot wide"><img src="01-settings-button.jpg" alt="แถบปุ่มล่างซ้าย วงแดงที่ปุ่มม้วนกระดาษ"></div></article>
+
+    <article class="step"><div class="head"><span class="num">3</span><div>
+      <h2>เลือก “ตั้งค่า”</h2>
+      <p>เมนูระบบจะขึ้นมา กด <b>ตั้งค่า</b> (กรอบแดง) <span class="warn">อย่ากด “ออกเกม”</span></p>
+    </div></div>
+    <div class="shot"><img src="02-system-menu.jpg" alt="เมนูระบบ กรอบแดงที่ปุ่มตั้งค่า"></div></article>
+
+    <article class="step"><div class="head"><span class="num">4</span><div>
+      <h2>กดแท็บ “ระบบเกม”</h2>
+      <p>หน้าตั้งค่าเกมเปิดที่แท็บ “ภาพ” ก่อน ให้กดแท็บ <b>ระบบเกม</b> ด้านขวา</p>
+    </div></div>
+    <div class="shot"><img src="03-system-tab.jpg" alt="หน้าตั้งค่าเกม กรอบแดงที่แท็บระบบเกม"></div></article>
+
+    <article class="step"><div class="head"><span class="num">5</span><div>
+      <h2>เปิด 2 ตัวนี้</h2>
+      <p><b>รับคำเชิญปาร์ตี้</b> = เปิด · <b>รับคำเชิญปาร์ตี้อัตโนมัติ</b> = เปิด (ปุ่ม “เปิด” มีกรอบสว่าง) แล้วกด ✕ ปิดหน้าต่าง</p>
+    </div></div>
+    <div class="shot"><img src="04-party-toggles.jpg" alt="แท็บระบบเกม กรอบแดงที่รับคำเชิญปาร์ตี้และรับคำเชิญปาร์ตี้อัตโนมัติ"></div></article>
+
+    <section class="finish">
+      <h2>6. รอหัวตี้เชิญ</h2>
+      <p>หัวตี้คือ <b>RichyCala</b> · เปิดอัตโนมัติไว้แล้ว พอหัวตี้เชิญจะเข้าตี้ได้เองทันที · ถ้าหลุดตี้ ไม่ต้องทำอะไร ยืนที่จุดงูแล้วรอเชิญใหม่</p>
+    </section>
+
+  </div></main>
+  <footer>ภาพจากเกมจริง ถ่ายเมื่อ 11 ธ.ค. 2569 · Yulgang Rebuild</footer>
+</body>
+</html>
